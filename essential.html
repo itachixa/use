@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Ressources IA + Cybersécurité — Plan 3 ans</title>
+  <style>
+    :root{--bg:#0f1724;--card:#0b1220;--accent:#0ea5e9;--muted:#94a3b8;color-scheme:dark}
+    body{font-family:Inter,ui-sans-serif,system-ui,Segoe UI,Roboto,"Helvetica Neue",Arial;margin:0;background:linear-gradient(180deg,#071027 0%,#071427 100%);color:#e6eef8}
+    .wrap{max-width:980px;margin:36px auto;padding:28px}
+    header{display:flex;align-items:center;gap:16px}
+    h1{margin:0;font-size:26px}
+    p.lead{color:var(--muted);margin:6px 0 18px}
+    .grid{display:grid;grid-template-columns:1fr 360px;gap:18px}
+    .card{background:linear-gradient(180deg,rgba(255,255,255,0.02),rgba(255,255,255,0.01));padding:18px;border-radius:14px;box-shadow:0 6px 18px rgba(5,10,20,0.6);}
+    a.link{color:var(--accent);text-decoration:none}
+    ul{padding-left:18px}
+    .badge{display:inline-block;padding:6px 10px;border-radius:999px;background:rgba(14,165,233,0.12);color:var(--accent);font-weight:600}
+    footer{margin-top:18px;color:var(--muted);font-size:13px}
+    .section-title{font-weight:700;margin:6px 0 12px}
+    code{background:#021021;padding:2px 6px;border-radius:6px}
+    .tools{display:flex;flex-wrap:wrap;gap:8px}
+    .tool{background:rgba(255,255,255,0.02);padding:8px 10px;border-radius:10px}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <h1>Ressources IA + Cybersécurité</h1>
+        <p class="lead">Plan 3 ans — cours, labs, docs, outils et parcours concret pour devenir ingénieur IA + cyber (trading) — organisé pour toi.</p>
+      </div>
+      <div style="margin-left:auto;text-align:right">
+        <span class="badge">Plan 2025–2028</span>
+      </div>
+    </header>
+
+    <div class="grid">
+      <main class="card">
+        <h2 class="section-title">Parcours condensé</h2>
+        <ol>
+          <li><strong>Année 1 — Bases</strong> : Python, Linux, Git, cours ML (Andrew Ng / fast.ai), TryHackMe PreSecurity.</li>
+          <li><strong>Année 2 — Pratique</strong> : Projets ML (Kaggle), labs pentest (HTB, PortSwigger), première certif (Security+ / eJPT).</li>
+          <li><strong>Année 3 — Professionnalisation</strong> : Portfolio (GitHub), certif avancée (OSCP), postuler (SOC / Jr Pentester / MLE fintech).</li>
+        </ol>
+
+        <h3 class="section-title">Liens essentiels (cours)</h3>
+        <ul>
+          <li><a class="link" href="https://www.coursera.org/learn/machine-learning">Coursera — Machine Learning (Andrew Ng)</a></li>
+          <li><a class="link" href="https://www.fast.ai/">fast.ai — Practical Deep Learning for Coders</a></li>
+          <li><a class="link" href="https://www.freecodecamp.org/learn/machine-learning-with-python/">freeCodeCamp — Machine Learning with Python</a></li>
+          <li><a class="link" href="https://www.kaggle.com/">Kaggle — datasets & competitions</a></li>
+        </ul>
+
+        <h3 class="section-title">Labs & pratique (cyber)</h3>
+        <ul>
+          <li><a class="link" href="https://tryhackme.com/">TryHackMe</a> — parcours guidés (excellent début)</li>
+          <li><a class="link" href="https://www.hackthebox.com/">Hack The Box</a> — VMs et challenges</li>
+          <li><a class="link" href="https://portswigger.net/web-security">PortSwigger Web Security Academy</a> — web hacking gratuit</li>
+          <li><a class="link" href="https://vulnhub.com/">VulnHub</a>, <a class="link" href="https://overthewire.org/wargames/">OverTheWire</a></li>
+        </ul>
+
+        <h3 class="section-title">Certifications stratégiques</h3>
+        <ul>
+          <li>CompTIA Security+ — début</li>
+          <li>eJPT (INE) — pentest pratique</li>
+          <li>OSCP (Offensive Security) — avancée</li>
+          <li>AWS/Azure Security specialty (cloud security)</li>
+        </ul>
+
+        <h3 class="section-title">Livres & docs</h3>
+        <ul>
+          <li><em>Hands-On Machine Learning</em> — Aurélien Géron</li>
+          <li><em>The Web Application Hacker's Handbook</em> — PortSwigger</li>
+          <li>MITRE ATT&CK, OWASP Top 10 (docs officiels)</li>
+        </ul>
+
+        <h3 class="section-title">Outils à connaître</h3>
+        <div class="tools">
+          <span class="tool">Python (NumPy, Pandas)</span>
+          <span class="tool">TensorFlow / PyTorch</span>
+          <span class="tool">Docker</span>
+          <span class="tool">Nmap</span>
+          <span class="tool">Wireshark</span>
+          <span class="tool">Metasploit</span>
+          <span class="tool">Burp Suite</span>
+          <span class="tool">JupyterLab</span>
+          <span class="tool">Kafka / PostgreSQL</span>
+        </div>
+
+        <h3 class="section-title">Projets recommandés</h3>
+        <ul>
+          <li>Bot de trading ML (backtest sur QuantConnect ou backtrader)</li>
+          <li>Plateforme web+mobile (Next.js + Flutter) affichant prédictions ML</li>
+          <li>Lab pentest complet — writeups & scripts sur GitHub</li>
+          <li>Dashboard XAI montrant pourquoi un modèle a pris une décision</li>
+        </ul>
+
+        <footer>
+          <p>Tu peux sauvegarder cette page comme guide. Si tu veux je peux convertir en PDF ou te fournir un planning hebdo détaillé.</p>
+        </footer>
+      </main>
+
+      <aside class="card">
+        <h3 class="section-title">Ressources rapides</h3>
+        <ul>
+          <li><a class="link" href="https://www.quantconnect.com/">QuantConnect</a></li>
+          <li><a class="link" href="https://www.pythontutorial.net/">Python Official docs</a></li>
+          <li><a class="link" href="https://attack.mitre.org/">MITRE ATT&CK</a></li>
+          <li><a class="link" href="https://owasp.org/www-project-top-ten/">OWASP Top 10</a></li>
+        </ul>
+
+        <h4 class="section-title">Chaînes YouTube</h4>
+        <ul>
+          <li>John Hammond</li>
+          <li>NetworkChuck</li>
+          <li>Sentdex</li>
+          <li>Two Minute Papers</li>
+        </ul>
+
+        <h4 class="section-title">Checklist rapide</h4>
+        <ul>
+          <li>Créer GitHub + LinkedIn</li>
+          <li>Installer Miniconda + Docker</li>
+          <li>Commencer TryHackMe + porter projets sur GitHub</li>
+          <li>Passer Security+ puis eJPT/OSCP</li>
+        </ul>
+      </aside>
+    </div>
+  </div>
+</body>
+</html>
